@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Abdelhadi
 
-<!--
-**abdelhadielmoujibi/abdelhadielmoujibi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Java & Spring Boot developer**
 
-Here are some ideas to get you started:
+I work with Java and Spring Boot, exploring application development through projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected Java projects
+
+- [SpringBoot](https://github.com/abdelhadielmoujibi/SpringBoot) - A Spring Boot project using Maven.
+- [LibraryManagement](https://github.com/abdelhadielmoujibi/LibraryManagement) - A Java library management project.
+- [quiz-app](https://github.com/abdelhadielmoujibi/quiz-app) - A Java project with student, teacher and course models.
+
+## Toolkit
+
+Java · Spring Boot · Maven
