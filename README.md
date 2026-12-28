@@ -22,3 +22,7 @@ I'm a Java and Spring Boot developer exploring application development through p
 | [SpringBoot](https://github.com/abdelhadielmoujibi/SpringBoot) | [LibraryManagement](https://github.com/abdelhadielmoujibi/LibraryManagement) | [quiz-app](https://github.com/abdelhadielmoujibi/quiz-app) |
 | :--- | :--- | :--- |
 | A Spring Boot project built with Maven. | A Java library management project. | A Java project with student, teacher, and course models. |
+
+## Contribution activity
+
+![Contribution snake](https://raw.githubusercontent.com/abdelhadielmoujibi/abdelhadielmoujibi/output/github-contribution-grid-snake.svg)
