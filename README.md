@@ -11,7 +11,7 @@ Java & Spring Boot | Application development
 ```
 
 ## About
-I'm a Java and Spring Boot developer exploring application development through projects.
+I'm a Java and Spring Boot developer exploring application development through projects .
 
 ## Toolbox
 
